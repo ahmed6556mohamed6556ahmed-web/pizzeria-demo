@@ -152,8 +152,8 @@
     toast: function (msg, kind) {
       var t = document.createElement('div');
       t.textContent = msg;
-      t.style.cssText = 'position:fixed;z-index:999;inset-block-end:26px;inset-inline-start:50%;transform:translateX(50%) translateY(20px);'
-        + 'background:' + (kind === 'err' ? '#C0432F' : '#0A1F1C') + ';color:#fff;padding:14px 22px;border-radius:14px;font-family:inherit;'
+      t.style.cssText = 'position:fixed;z-index:999;inset-block-end:104px;inset-inline-start:50%;transform:translateX(50%) translateY(20px);'
+        + 'background:' + (kind === 'err' ? '#C0432F' : '#5C1A14') + ';color:#fff;padding:14px 22px;border-radius:14px;font-family:inherit;'
         + 'font-size:15px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);opacity:0;transition:.3s;max-width:88vw';
       document.body.appendChild(t);
       requestAnimationFrame(function () { t.style.opacity = '1'; t.style.transform = 'translateX(50%) translateY(0)'; });
